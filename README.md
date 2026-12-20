@@ -1,4 +1,4 @@
-﻿# EduPro: Instructor Performance & Course Quality Evaluation
+# EduPro: Instructor Performance & Course Quality Evaluation
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B.svg)](https://streamlit.io/)
@@ -29,3 +29,15 @@ The repository separates ingestion, KPI aggregation, non-parametric statistical 
 ```text
 data/raw/edupro_data.xlsx
         │
+        ▼
+src/ingest_validate.py   ──► Schema enforcement, type normalization, data integrity checks
+        │
+        ▼
+src/kpis.py              ──► Dual-grain KPI tables (course-level & transaction-level), EIR calculation
+        │
+        ▼
+src/stats_analysis.py    ──► Kruskal-Wallis H tests, epsilon-squared (ε²) effect sizes, concentration rankings
+        │
+        ├──► data/processed/        (Generated CSV/Parquet artifacts; ignored in Git)
+        ├──► reports/               (Research paper & executive governance summary)
+        └──► app/streamlit_app.py   (Interactive 3-tab Plotly + Streamlit dashboard)
