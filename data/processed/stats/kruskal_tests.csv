@@ -1,0 +1,7 @@
+group_col,value_col,n_groups,kruskal_h,p_value,epsilon_sq
+CourseCategory,CourseRating,12,91.1547,9.8984039431667e-15,0.0916
+CourseLevel,CourseRating,3,19.0072,7.458297952062954e-05,0.0192
+Gender,TeacherRating,2,27.8763,1.2932660536252182e-07,0.0304
+Expertise,TeacherRating,12,387.7784,2.4003373609158327e-76,0.4306
+CourseCategory,Amount,12,2307.0677,0.0,0.2299
+CourseType,Amount,2,9369.2506,0.0,0.937

@@ -1,0 +1,61 @@
+TeacherID,TeacherName,Expertise,YearsOfExperience,TeacherRating,transactions,unique_courses,revenue
+TC00042,Yolanda Levine,Machine Learning,21,4.97,3061,55,281719.73
+TC00040,Kimberly Miller,Cybersecurity,24,4.58,3025,55,284933.49
+TC00031,Brenda Mercer,Cybersecurity,1,1.86,164,15,9226.36
+TC00028,Timothy Bailey,Business,3,1.06,161,16,31102.99
+TC00058,Andrew Anderson,Web Development,7,3.71,138,10,5515.21
+TC00033,Wesley Garcia,Design,12,4.04,137,8,9539.04
+TC00027,Laurie Michael,Artificial Intelligence,3,1.55,133,13,29723.739999999998
+TC00008,Steven Walker,Data Science,15,3.54,133,9,11851.45
+TC00056,Alexis Everett,Programming,9,3.95,123,8,11163.13
+TC00053,Aaron Kirby,Marketing,9,4.29,120,9,2564.97
+TC00037,Debra Escobar,Finance,8,4.39,117,10,5055.79
+TC00016,David Carlson,Data Science,1,2.92,108,17,7610.6
+TC00052,Susan Johnson,Business,12,3.43,97,19,16773.24
+TC00023,Robert Mack,Finance,4,2.99,95,18,3299.98
+TC00049,Valerie Wiley,Machine Learning,6,3.46,95,16,556.8
+TC00018,Kari Pierce,Project Management,11,4.28,93,8,18621.84
+TC00060,Benjamin Gray,Project Management,14,3.32,92,15,15537.36
+TC00010,Frances Sanchez,Data Science,1,2.18,81,17,5726.94
+TC00044,Barbara Maynard,Finance,4,2.61,77,14,1622.8400000000001
+TC00038,Jeffrey Clark,Digital Marketing,1,2.38,70,18,3805.6299999999997
+TC00043,John Williams,Project Management,1,1.05,68,14,8800.9
+TC00002,Jill Day,Digital Marketing,9,4.14,68,9,5392.98
+TC00029,David Webb,Artificial Intelligence,2,3.1,66,18,11323.98
+TC00047,Brad Griffin,Design,4,1.79,65,14,2961.17
+TC00051,John Obrien,Design,2,1.77,63,14,1106.26
+TC00015,John Armstrong,Data Science,7,3.07,61,20,4451.16
+TC00003,Amber Torres,Design,4,1.56,59,15,2879.93
+TC00009,Alexander Tucker,Project Management,2,2.22,58,15,9835.72
+TC00024,Michael Kim,Digital Marketing,6,4.22,57,8,5215.17
+TC00014,Susan Randolph,Project Management,3,2.45,57,13,9745.09
+TC00045,Emily Gutierrez,Web Development,5,1.07,56,17,1667.38
+TC00030,David Aguirre,Artificial Intelligence,6,3.01,54,17,10969.24
+TC00021,Adam Holmes,Machine Learning,2,3.99,51,9,824.08
+TC00017,Brian Perez,Digital Marketing,4,2.33,51,17,2621.8599999999997
+TC00026,Patrick Wilson,Web Development,1,2.83,51,15,1518.35
+TC00034,Brandon Dawson,Web Development,3,2.79,51,15,648.6
+TC00057,Brittany Scott,Data Science,7,3.44,49,15,5070.4
+TC00007,Angela Beard,Machine Learning,6,4.36,49,9,2119.7
+TC00006,Rebecca Webb,Cybersecurity,14,3.36,48,15,2047.08
+TC00025,Justin Pham,Web Development,4,2.17,48,15,363.94
+TC00004,Kristi Scott,Machine Learning,9,4.39,47,8,616.53
+TC00059,Noah Stewart,Cybersecurity,6,3.82,47,10,4973.35
+TC00005,David Williams,Finance,2,3.11,47,18,1508.1699999999998
+TC00011,Carol Edwards,Artificial Intelligence,8,3.55,46,9,10220.18
+TC00036,Brenda Mclean,Digital Marketing,4,1.39,46,15,2598.27
+TC00054,Shelby Patrick,Artificial Intelligence,7,4.28,46,9,11551.14
+TC00041,Kevin Simpson,Artificial Intelligence,7,3.55,44,7,9785.05
+TC00022,John Holmes,Digital Marketing,3,2.5,42,16,2434.94
+TC00039,Elizabeth Bishop,Finance,7,3.31,41,16,741.5799999999999
+TC00035,Sharon Jackson,Digital Marketing,5,3.13,38,14,2941.46
+TC00055,Alison Wilson,Cybersecurity,12,3.53,37,8,4212.1
+TC00001,Leonard Montgomery,Cybersecurity,6,3.24,36,15,2024.4
+TC00032,James Holder,Cybersecurity,1,3.11,36,15,2400.2
+TC00019,Tommy Haynes,Digital Marketing,8,3.4,35,17,1839.53
+TC00048,Theresa Gonzalez,Finance,7,3.18,33,15,462.93
+TC00046,Brent Walters,Cybersecurity,6,3.87,31,9,2744.27
+TC00012,Christopher Nelson,Cybersecurity,2,3.85,26,9,1655.15
+TC00020,Tara Reynolds,Digital Marketing,10,3.23,25,14,774.0799999999999
+TC00050,Alexander Williams,Digital Marketing,3,3.41,24,15,1508.67
+TC00013,Brian Carrillo,Digital Marketing,6,3.42,23,14,817.3499999999999

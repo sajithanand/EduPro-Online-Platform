@@ -1,0 +1,2 @@
+avg_teacher_rating_unweighted,avg_teacher_rating_weighted,avg_course_rating_unweighted,avg_course_rating_weighted,mean_rating_consistency_index,experience_teacher_pearson_r,experience_teacher_pearson_p,experience_teacher_spearman_rho,experience_teacher_spearman_p,experience_course_pearson_r,experience_course_pearson_p,enrollment_influence_ratio_high_vs_low
+3.125,4.0878,3.0978,3.1233,86.53,0.7218,1.3501231131595531e-143,0.7533,3.156941950764144e-163,-0.0131,0.6960200941175446,0.986
