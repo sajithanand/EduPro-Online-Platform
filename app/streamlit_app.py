@@ -20,6 +20,11 @@ def load_data():
     return tx, ci, kpi_summary, kruskal, expertise, volume
 
 
+def render_table(df: pd.DataFrame) -> None:
+    """Render a small HTML table without Streamlit's PyArrow dataframe serializer."""
+    st.markdown(df.to_html(index=False, escape=True, border=0), unsafe_allow_html=True)
+
+
 tx, ci, kpi_summary, kruskal, expertise, volume = load_data()
 
 st.title("EduPro Instructor Performance & Course Quality")
@@ -65,7 +70,7 @@ with tab1:
         .agg(transactions=("TransactionID", "count"), revenue=("Amount", "sum"))
     )
     lb = lb[lb["transactions"] >= min_tx].sort_values("transactions", ascending=False)
-    st.dataframe(lb, width="stretch", hide_index=True)
+    render_table(lb)
 
     fig_conc = px.bar(
         volume.head(10),
@@ -97,4 +102,4 @@ with tab3:
         width="stretch",
     )
     st.subheader("Kruskal-Wallis Effect Sizes (Full Dataset)")
-    st.dataframe(kruskal, width="stretch", hide_index=True)
+    render_table(kruskal)
