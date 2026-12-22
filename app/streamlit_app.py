@@ -11,8 +11,8 @@ PROC = BASE / "data" / "processed"
 
 @st.cache_data
 def load_data():
-    tx = pd.read_parquet(PROC / "transactions_enriched.parquet")
-    ci = pd.read_parquet(PROC / "course_instructor_grain.parquet")
+    tx = pd.read_csv(PROC / "transactions_enriched.csv")
+    ci = pd.read_csv(PROC / "course_instructor_grain.csv")
     kpi_summary = pd.read_csv(PROC / "kpis" / "kpi_summary.csv")
     kruskal = pd.read_csv(PROC / "stats" / "kruskal_tests.csv")
     expertise = pd.read_csv(PROC / "stats" / "expertise_matrix.csv")
@@ -23,7 +23,7 @@ def load_data():
 tx, ci, kpi_summary, kruskal, expertise, volume = load_data()
 
 st.title("EduPro Instructor Performance & Course Quality")
-st.caption("Backed by validated Parquet grains and precomputed KPI/statistical tables.")
+st.caption("Backed by validated CSV data grains and precomputed KPI/statistical tables.")
 
 # Sidebar filters
 exp_opts = sorted(tx["Expertise"].dropna().unique())

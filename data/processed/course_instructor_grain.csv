@@ -1,0 +1,888 @@
+CourseID,TeacherID,EnrollmentCount,CourseName,CourseCategory,CourseType,CourseLevel,CoursePrice,CourseDuration,CourseRating,TeacherName,Age,Gender,Expertise,YearsOfExperience,TeacherRating
+CR00001,TC00003,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Amber Torres,32,Male,Design,4,1.56
+CR00001,TC00005,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,David Williams,34,Male,Finance,2,3.11
+CR00001,TC00009,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00001,TC00010,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00001,TC00015,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,John Armstrong,43,Male,Data Science,7,3.07
+CR00001,TC00016,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,David Carlson,33,Male,Data Science,1,2.92
+CR00001,TC00017,3,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00001,TC00019,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00001,TC00022,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00001,TC00023,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Robert Mack,32,Male,Finance,4,2.99
+CR00001,TC00026,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00001,TC00027,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00001,TC00028,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Timothy Bailey,27,Female,Business,3,1.06
+CR00001,TC00030,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00001,TC00031,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00001,TC00035,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00001,TC00036,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00001,TC00038,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00001,TC00039,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00001,TC00040,46,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00001,TC00042,63,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00001,TC00045,2,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00001,TC00047,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Brad Griffin,27,Male,Design,4,1.79
+CR00001,TC00050,1,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00001,TC00056,22,Python Basics,Programming,Paid,Beginner,472.28,11.0,4.74,Alexis Everett,35,Female,Programming,9,3.95
+CR00002,TC00015,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,John Armstrong,43,Male,Data Science,7,3.07
+CR00002,TC00016,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,David Carlson,33,Male,Data Science,1,2.92
+CR00002,TC00017,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00002,TC00019,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00002,TC00022,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00002,TC00023,3,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Robert Mack,32,Male,Finance,4,2.99
+CR00002,TC00025,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Justin Pham,29,Male,Web Development,4,2.17
+CR00002,TC00026,2,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00002,TC00028,3,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Timothy Bailey,27,Female,Business,3,1.06
+CR00002,TC00039,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00002,TC00040,47,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00002,TC00042,51,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00002,TC00044,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Barbara Maynard,27,Male,Finance,4,2.61
+CR00002,TC00045,3,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00002,TC00047,4,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Brad Griffin,27,Male,Design,4,1.79
+CR00002,TC00048,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00002,TC00049,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00002,TC00050,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00002,TC00052,1,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Susan Johnson,34,Female,Business,12,3.43
+CR00002,TC00056,24,Java Programming,Programming,Free,Intermediate,0.0,37.7,2.43,Alexis Everett,35,Female,Programming,9,3.95
+CR00003,TC00003,2,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Amber Torres,32,Male,Design,4,1.56
+CR00003,TC00005,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,David Williams,34,Male,Finance,2,3.11
+CR00003,TC00006,3,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00003,TC00009,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00003,TC00010,2,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00003,TC00014,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Susan Randolph,49,Male,Project Management,3,2.45
+CR00003,TC00015,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,John Armstrong,43,Male,Data Science,7,3.07
+CR00003,TC00016,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,David Carlson,33,Male,Data Science,1,2.92
+CR00003,TC00017,2,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00003,TC00019,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00003,TC00022,2,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00003,TC00023,2,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Robert Mack,32,Male,Finance,4,2.99
+CR00003,TC00025,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Justin Pham,29,Male,Web Development,4,2.17
+CR00003,TC00028,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Timothy Bailey,27,Female,Business,3,1.06
+CR00003,TC00031,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00003,TC00034,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00003,TC00035,3,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00003,TC00036,2,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00003,TC00038,3,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00003,TC00039,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00003,TC00040,69,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00003,TC00042,39,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00003,TC00044,3,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Barbara Maynard,27,Male,Finance,4,2.61
+CR00003,TC00047,2,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Brad Griffin,27,Male,Design,4,1.79
+CR00003,TC00051,3,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,John Obrien,36,Female,Design,2,1.77
+CR00003,TC00052,1,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Susan Johnson,34,Female,Business,12,3.43
+CR00003,TC00056,24,C++ for Beginners,Programming,Free,Beginner,0.0,19.53,3.85,Alexis Everett,35,Female,Programming,9,3.95
+CR00004,TC00003,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Amber Torres,32,Male,Design,4,1.56
+CR00004,TC00006,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00004,TC00009,6,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00004,TC00010,2,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00004,TC00013,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00004,TC00015,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,John Armstrong,43,Male,Data Science,7,3.07
+CR00004,TC00016,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,David Carlson,33,Male,Data Science,1,2.92
+CR00004,TC00017,4,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00004,TC00019,2,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00004,TC00022,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00004,TC00023,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Robert Mack,32,Male,Finance,4,2.99
+CR00004,TC00026,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00004,TC00028,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Timothy Bailey,27,Female,Business,3,1.06
+CR00004,TC00029,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00004,TC00030,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00004,TC00032,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,James Holder,44,Male,Cybersecurity,1,3.11
+CR00004,TC00036,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00004,TC00038,2,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00004,TC00039,3,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00004,TC00040,47,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00004,TC00042,45,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00004,TC00043,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,John Williams,30,Female,Project Management,1,1.05
+CR00004,TC00045,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00004,TC00050,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00004,TC00051,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,John Obrien,36,Female,Design,2,1.77
+CR00004,TC00056,25,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Alexis Everett,35,Female,Programming,9,3.95
+CR00004,TC00060,1,Advanced Python,Programming,Free,Beginner,0.0,45.13,2.88,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00005,TC00001,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00005,TC00003,3,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Amber Torres,32,Male,Design,4,1.56
+CR00005,TC00005,3,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,David Williams,34,Male,Finance,2,3.11
+CR00005,TC00009,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00005,TC00010,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00005,TC00014,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Susan Randolph,49,Male,Project Management,3,2.45
+CR00005,TC00015,2,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,John Armstrong,43,Male,Data Science,7,3.07
+CR00005,TC00016,3,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,David Carlson,33,Male,Data Science,1,2.92
+CR00005,TC00022,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00005,TC00023,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Robert Mack,32,Male,Finance,4,2.99
+CR00005,TC00025,2,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Justin Pham,29,Male,Web Development,4,2.17
+CR00005,TC00028,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Timothy Bailey,27,Female,Business,3,1.06
+CR00005,TC00029,3,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00005,TC00030,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00005,TC00031,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00005,TC00032,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,James Holder,44,Male,Cybersecurity,1,3.11
+CR00005,TC00036,2,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00005,TC00038,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00005,TC00040,52,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00005,TC00042,47,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00005,TC00043,3,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,John Williams,30,Female,Project Management,1,1.05
+CR00005,TC00044,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Barbara Maynard,27,Male,Finance,4,2.61
+CR00005,TC00045,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00005,TC00049,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00005,TC00051,2,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,John Obrien,36,Female,Design,2,1.77
+CR00005,TC00052,2,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Susan Johnson,34,Female,Business,12,3.43
+CR00005,TC00056,25,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Alexis Everett,35,Female,Programming,9,3.95
+CR00005,TC00057,2,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Brittany Scott,44,Male,Data Science,7,3.44
+CR00005,TC00060,1,Full Stack Development,Programming,Free,Beginner,0.0,28.68,1.28,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00006,TC00001,1,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00006,TC00003,7,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Amber Torres,32,Male,Design,4,1.56
+CR00006,TC00005,1,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,David Williams,34,Male,Finance,2,3.11
+CR00006,TC00019,2,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00006,TC00029,1,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00006,TC00032,1,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,James Holder,44,Male,Cybersecurity,1,3.11
+CR00006,TC00033,27,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Wesley Garcia,39,Female,Design,12,4.04
+CR00006,TC00035,2,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00006,TC00040,43,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00006,TC00042,52,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00006,TC00047,9,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Brad Griffin,27,Male,Design,4,1.79
+CR00006,TC00049,1,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00006,TC00051,4,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,John Obrien,36,Female,Design,2,1.77
+CR00006,TC00052,3,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Susan Johnson,34,Female,Business,12,3.43
+CR00006,TC00057,2,Graphic Design Basics,Design,Paid,Advanced,276.37,48.84,2.72,Brittany Scott,44,Male,Data Science,7,3.44
+CR00007,TC00003,19,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Amber Torres,32,Male,Design,4,1.56
+CR00007,TC00005,1,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,David Williams,34,Male,Finance,2,3.11
+CR00007,TC00006,2,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00007,TC00013,2,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00007,TC00015,2,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,John Armstrong,43,Male,Data Science,7,3.07
+CR00007,TC00019,1,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00007,TC00029,1,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00007,TC00030,2,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00007,TC00033,26,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Wesley Garcia,39,Female,Design,12,4.04
+CR00007,TC00035,1,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00007,TC00039,1,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00007,TC00040,52,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00007,TC00042,51,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00007,TC00047,8,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Brad Griffin,27,Male,Design,4,1.79
+CR00007,TC00051,8,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,John Obrien,36,Female,Design,2,1.77
+CR00007,TC00057,1,UI/UX Design,Design,Free,Advanced,0.0,48.68,2.61,Brittany Scott,44,Male,Data Science,7,3.44
+CR00008,TC00003,4,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Amber Torres,32,Male,Design,4,1.56
+CR00008,TC00006,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00008,TC00013,2,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00008,TC00015,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,John Armstrong,43,Male,Data Science,7,3.07
+CR00008,TC00020,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00008,TC00033,21,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Wesley Garcia,39,Female,Design,12,4.04
+CR00008,TC00039,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00008,TC00040,45,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00008,TC00042,51,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00008,TC00047,13,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Brad Griffin,27,Male,Design,4,1.79
+CR00008,TC00048,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00008,TC00050,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00008,TC00051,14,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,John Obrien,36,Female,Design,2,1.77
+CR00008,TC00057,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Brittany Scott,44,Male,Data Science,7,3.44
+CR00008,TC00060,1,Photoshop Mastery,Design,Free,Advanced,0.0,2.87,1.52,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00009,TC00001,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00009,TC00003,6,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Amber Torres,32,Male,Design,4,1.56
+CR00009,TC00005,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,David Williams,34,Male,Finance,2,3.11
+CR00009,TC00013,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00009,TC00019,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00009,TC00020,2,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00009,TC00029,2,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00009,TC00030,2,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00009,TC00032,2,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,James Holder,44,Male,Cybersecurity,1,3.11
+CR00009,TC00033,29,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Wesley Garcia,39,Female,Design,12,4.04
+CR00009,TC00040,38,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00009,TC00042,44,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00009,TC00047,12,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Brad Griffin,27,Male,Design,4,1.79
+CR00009,TC00048,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00009,TC00049,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00009,TC00051,8,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,John Obrien,36,Female,Design,2,1.77
+CR00009,TC00052,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Susan Johnson,34,Female,Business,12,3.43
+CR00009,TC00057,2,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Brittany Scott,44,Male,Data Science,7,3.44
+CR00009,TC00060,1,Web Design Fundamentals,Design,Free,Beginner,0.0,48.19,4.51,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00010,TC00001,1,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00010,TC00003,7,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Amber Torres,32,Male,Design,4,1.56
+CR00010,TC00005,1,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,David Williams,34,Male,Finance,2,3.11
+CR00010,TC00013,1,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00010,TC00015,2,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,John Armstrong,43,Male,Data Science,7,3.07
+CR00010,TC00029,1,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00010,TC00030,1,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00010,TC00032,1,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,James Holder,44,Male,Cybersecurity,1,3.11
+CR00010,TC00033,28,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Wesley Garcia,39,Female,Design,12,4.04
+CR00010,TC00035,2,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00010,TC00039,2,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00010,TC00040,52,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00010,TC00042,52,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00010,TC00047,7,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Brad Griffin,27,Male,Design,4,1.79
+CR00010,TC00048,2,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00010,TC00051,16,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,John Obrien,36,Female,Design,2,1.77
+CR00010,TC00052,3,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Susan Johnson,34,Female,Business,12,3.43
+CR00010,TC00060,1,3D Modeling,Design,Free,Advanced,0.0,15.29,4.45,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00011,TC00002,1,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00011,TC00004,1,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00011,TC00007,2,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00011,TC00011,1,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00011,TC00021,1,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00011,TC00024,1,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00011,TC00028,24,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Timothy Bailey,27,Female,Business,3,1.06
+CR00011,TC00033,4,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Wesley Garcia,39,Female,Design,12,4.04
+CR00011,TC00037,1,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Debra Escobar,47,Male,Finance,8,4.39
+CR00011,TC00040,51,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00011,TC00041,1,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55
+CR00011,TC00042,41,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00011,TC00052,14,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Susan Johnson,34,Female,Business,12,3.43
+CR00011,TC00053,4,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00011,TC00058,2,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00011,TC00059,2,Entrepreneurship 101,Business,Paid,Intermediate,326.02,11.31,2.69,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00012,TC00007,3,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00012,TC00008,3,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Steven Walker,41,Male,Data Science,15,3.54
+CR00012,TC00012,2,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00012,TC00018,2,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Kari Pierce,47,Female,Project Management,11,4.28
+CR00012,TC00021,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00012,TC00028,30,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Timothy Bailey,27,Female,Business,3,1.06
+CR00012,TC00033,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Wesley Garcia,39,Female,Design,12,4.04
+CR00012,TC00037,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Debra Escobar,47,Male,Finance,8,4.39
+CR00012,TC00040,45,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00012,TC00042,58,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00012,TC00046,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00012,TC00052,16,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Susan Johnson,34,Female,Business,12,3.43
+CR00012,TC00053,2,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00012,TC00054,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00012,TC00055,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00012,TC00056,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Alexis Everett,35,Female,Programming,9,3.95
+CR00012,TC00058,4,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00012,TC00059,1,Business Strategy,Business,Paid,Advanced,487.92,36.01,3.64,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00013,TC00002,3,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00013,TC00004,4,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00013,TC00007,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00013,TC00008,2,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Steven Walker,41,Male,Data Science,15,3.54
+CR00013,TC00011,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00013,TC00012,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00013,TC00018,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Kari Pierce,47,Female,Project Management,11,4.28
+CR00013,TC00021,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00013,TC00024,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00013,TC00028,30,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Timothy Bailey,27,Female,Business,3,1.06
+CR00013,TC00037,2,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Debra Escobar,47,Male,Finance,8,4.39
+CR00013,TC00040,51,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00013,TC00042,47,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00013,TC00046,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00013,TC00052,17,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Susan Johnson,34,Female,Business,12,3.43
+CR00013,TC00054,2,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00013,TC00055,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00013,TC00056,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Alexis Everett,35,Female,Programming,9,3.95
+CR00013,TC00058,1,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00013,TC00059,2,Finance for Startups,Business,Free,Advanced,0.0,15.84,2.0,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00014,TC00002,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00014,TC00007,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00014,TC00008,3,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Steven Walker,41,Male,Data Science,15,3.54
+CR00014,TC00011,3,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00014,TC00012,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00014,TC00021,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00014,TC00024,2,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00014,TC00028,34,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Timothy Bailey,27,Female,Business,3,1.06
+CR00014,TC00037,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Debra Escobar,47,Male,Finance,8,4.39
+CR00014,TC00040,54,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00014,TC00041,3,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55
+CR00014,TC00042,43,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00014,TC00046,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00014,TC00052,17,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Susan Johnson,34,Female,Business,12,3.43
+CR00014,TC00053,2,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00014,TC00054,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00014,TC00058,1,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00014,TC00059,2,Sales Mastery,Business,Free,Advanced,0.0,22.29,3.15,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00015,TC00002,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00015,TC00004,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00015,TC00008,3,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Steven Walker,41,Male,Data Science,15,3.54
+CR00015,TC00011,2,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00015,TC00012,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00015,TC00018,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Kari Pierce,47,Female,Project Management,11,4.28
+CR00015,TC00028,27,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Timothy Bailey,27,Female,Business,3,1.06
+CR00015,TC00033,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Wesley Garcia,39,Female,Design,12,4.04
+CR00015,TC00037,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Debra Escobar,47,Male,Finance,8,4.39
+CR00015,TC00040,40,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00015,TC00042,68,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00015,TC00046,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00015,TC00052,12,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Susan Johnson,34,Female,Business,12,3.43
+CR00015,TC00053,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00015,TC00054,2,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00015,TC00055,2,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00015,TC00056,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Alexis Everett,35,Female,Programming,9,3.95
+CR00015,TC00058,2,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00015,TC00059,1,Leadership Essentials,Business,Paid,Beginner,285.05,34.78,1.96,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00016,TC00001,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00016,TC00003,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Amber Torres,32,Male,Design,4,1.56
+CR00016,TC00005,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,David Williams,34,Male,Finance,2,3.11
+CR00016,TC00006,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00016,TC00010,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00016,TC00013,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00016,TC00014,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Susan Randolph,49,Male,Project Management,3,2.45
+CR00016,TC00015,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,John Armstrong,43,Male,Data Science,7,3.07
+CR00016,TC00017,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00016,TC00020,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00016,TC00023,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Robert Mack,32,Male,Finance,4,2.99
+CR00016,TC00025,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Justin Pham,29,Male,Web Development,4,2.17
+CR00016,TC00026,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00016,TC00027,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00016,TC00028,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Timothy Bailey,27,Female,Business,3,1.06
+CR00016,TC00029,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00016,TC00030,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00016,TC00031,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00016,TC00032,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,James Holder,44,Male,Cybersecurity,1,3.11
+CR00016,TC00034,3,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00016,TC00036,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00016,TC00038,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00016,TC00040,47,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00016,TC00042,52,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00016,TC00043,2,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,John Williams,30,Female,Project Management,1,1.05
+CR00016,TC00044,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Barbara Maynard,27,Male,Finance,4,2.61
+CR00016,TC00045,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00016,TC00047,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Brad Griffin,27,Male,Design,4,1.79
+CR00016,TC00050,1,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00016,TC00053,16,Digital Marketing,Marketing,Free,Intermediate,0.0,42.68,4.72,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00017,TC00001,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00017,TC00006,4,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00017,TC00009,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00017,TC00010,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00017,TC00014,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Susan Randolph,49,Male,Project Management,3,2.45
+CR00017,TC00015,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,John Armstrong,43,Male,Data Science,7,3.07
+CR00017,TC00016,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,David Carlson,33,Male,Data Science,1,2.92
+CR00017,TC00017,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00017,TC00019,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00017,TC00020,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00017,TC00023,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Robert Mack,32,Male,Finance,4,2.99
+CR00017,TC00027,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00017,TC00028,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Timothy Bailey,27,Female,Business,3,1.06
+CR00017,TC00029,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00017,TC00030,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00017,TC00034,3,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00017,TC00035,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00017,TC00036,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00017,TC00038,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00017,TC00039,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00017,TC00040,42,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00017,TC00042,52,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00017,TC00044,2,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Barbara Maynard,27,Male,Finance,4,2.61
+CR00017,TC00045,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00017,TC00048,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00017,TC00051,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,John Obrien,36,Female,Design,2,1.77
+CR00017,TC00052,1,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Susan Johnson,34,Female,Business,12,3.43
+CR00017,TC00053,26,SEO Mastery,Marketing,Free,Advanced,0.0,29.37,4.79,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00018,TC00003,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Amber Torres,32,Male,Design,4,1.56
+CR00018,TC00009,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00018,TC00010,3,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00018,TC00015,3,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,John Armstrong,43,Male,Data Science,7,3.07
+CR00018,TC00016,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,David Carlson,33,Male,Data Science,1,2.92
+CR00018,TC00020,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00018,TC00022,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00018,TC00023,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Robert Mack,32,Male,Finance,4,2.99
+CR00018,TC00025,3,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Justin Pham,29,Male,Web Development,4,2.17
+CR00018,TC00027,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00018,TC00029,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00018,TC00031,2,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00018,TC00034,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00018,TC00038,3,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00018,TC00039,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00018,TC00040,52,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00018,TC00042,52,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00018,TC00044,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Barbara Maynard,27,Male,Finance,4,2.61
+CR00018,TC00045,2,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00018,TC00047,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Brad Griffin,27,Male,Design,4,1.79
+CR00018,TC00048,3,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00018,TC00049,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00018,TC00050,2,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00018,TC00051,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,John Obrien,36,Female,Design,2,1.77
+CR00018,TC00052,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Susan Johnson,34,Female,Business,12,3.43
+CR00018,TC00053,21,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00018,TC00057,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Brittany Scott,44,Male,Data Science,7,3.44
+CR00018,TC00060,1,Social Media Marketing,Marketing,Free,Advanced,0.0,15.44,2.01,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00019,TC00001,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00019,TC00003,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Amber Torres,32,Male,Design,4,1.56
+CR00019,TC00005,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,David Williams,34,Male,Finance,2,3.11
+CR00019,TC00006,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00019,TC00009,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00019,TC00010,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00019,TC00013,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00019,TC00016,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,David Carlson,33,Male,Data Science,1,2.92
+CR00019,TC00017,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00019,TC00023,3,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Robert Mack,32,Male,Finance,4,2.99
+CR00019,TC00025,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Justin Pham,29,Male,Web Development,4,2.17
+CR00019,TC00026,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00019,TC00028,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Timothy Bailey,27,Female,Business,3,1.06
+CR00019,TC00030,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00019,TC00031,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00019,TC00036,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00019,TC00039,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00019,TC00040,53,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00019,TC00042,60,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00019,TC00043,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,John Williams,30,Female,Project Management,1,1.05
+CR00019,TC00044,3,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Barbara Maynard,27,Male,Finance,4,2.61
+CR00019,TC00045,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00019,TC00049,2,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00019,TC00050,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00019,TC00051,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,John Obrien,36,Female,Design,2,1.77
+CR00019,TC00052,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Susan Johnson,34,Female,Business,12,3.43
+CR00019,TC00053,25,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00019,TC00060,1,Content Marketing,Marketing,Free,Advanced,0.0,18.0,2.98,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00020,TC00001,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00020,TC00003,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Amber Torres,32,Male,Design,4,1.56
+CR00020,TC00005,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,David Williams,34,Male,Finance,2,3.11
+CR00020,TC00006,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00020,TC00010,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00020,TC00014,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Susan Randolph,49,Male,Project Management,3,2.45
+CR00020,TC00017,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00020,TC00019,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00020,TC00020,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00020,TC00026,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00020,TC00027,3,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00020,TC00028,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Timothy Bailey,27,Female,Business,3,1.06
+CR00020,TC00030,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00020,TC00031,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00020,TC00034,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00020,TC00038,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00020,TC00040,48,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00020,TC00042,47,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00020,TC00043,2,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,John Williams,30,Female,Project Management,1,1.05
+CR00020,TC00045,4,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00020,TC00047,3,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Brad Griffin,27,Male,Design,4,1.79
+CR00020,TC00049,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00020,TC00050,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00020,TC00052,1,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Susan Johnson,34,Female,Business,12,3.43
+CR00020,TC00053,23,Email Marketing,Marketing,Free,Intermediate,0.0,46.25,4.11,Aaron Kirby,35,Male,Marketing,9,4.29
+CR00021,TC00008,30,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Steven Walker,41,Male,Data Science,15,3.54
+CR00021,TC00010,6,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00021,TC00015,9,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,John Armstrong,43,Male,Data Science,7,3.07
+CR00021,TC00016,22,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,David Carlson,33,Male,Data Science,1,2.92
+CR00021,TC00040,71,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00021,TC00042,51,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00021,TC00057,7,Data Analysis with Python,Data Science,Free,Intermediate,0.0,1.2,3.6,Brittany Scott,44,Male,Data Science,7,3.44
+CR00022,TC00008,22,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Steven Walker,41,Male,Data Science,15,3.54
+CR00022,TC00010,13,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00022,TC00015,6,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,John Armstrong,43,Male,Data Science,7,3.07
+CR00022,TC00016,16,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,David Carlson,33,Male,Data Science,1,2.92
+CR00022,TC00040,66,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00022,TC00042,50,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00022,TC00057,4,Data Visualization,Data Science,Free,Beginner,0.0,32.64,3.65,Brittany Scott,44,Male,Data Science,7,3.44
+CR00023,TC00008,23,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Steven Walker,41,Male,Data Science,15,3.54
+CR00023,TC00010,20,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00023,TC00015,8,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,John Armstrong,43,Male,Data Science,7,3.07
+CR00023,TC00016,15,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,David Carlson,33,Male,Data Science,1,2.92
+CR00023,TC00040,53,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00023,TC00042,59,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00023,TC00057,7,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,9.71,3.02,Brittany Scott,44,Male,Data Science,7,3.44
+CR00024,TC00008,25,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Steven Walker,41,Male,Data Science,15,3.54
+CR00024,TC00010,9,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00024,TC00015,5,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,John Armstrong,43,Male,Data Science,7,3.07
+CR00024,TC00016,21,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,David Carlson,33,Male,Data Science,1,2.92
+CR00024,TC00040,46,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00024,TC00042,56,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00024,TC00057,4,Big Data Analytics,Data Science,Paid,Advanced,117.68,48.09,2.57,Brittany Scott,44,Male,Data Science,7,3.44
+CR00025,TC00008,22,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Steven Walker,41,Male,Data Science,15,3.54
+CR00025,TC00010,14,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00025,TC00015,11,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,John Armstrong,43,Male,Data Science,7,3.07
+CR00025,TC00016,14,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,David Carlson,33,Male,Data Science,1,2.92
+CR00025,TC00040,54,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00025,TC00042,64,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00025,TC00057,13,Statistical Analysis,Data Science,Paid,Beginner,299.57,48.32,3.74,Brittany Scott,44,Male,Data Science,7,3.44
+CR00026,TC00004,9,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00026,TC00007,8,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00026,TC00010,2,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00026,TC00014,1,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Susan Randolph,49,Male,Project Management,3,2.45
+CR00026,TC00016,4,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,David Carlson,33,Male,Data Science,1,2.92
+CR00026,TC00021,10,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00026,TC00022,1,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00026,TC00023,2,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Robert Mack,32,Male,Finance,4,2.99
+CR00026,TC00025,3,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Justin Pham,29,Male,Web Development,4,2.17
+CR00026,TC00026,2,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00026,TC00031,4,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00026,TC00034,1,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00026,TC00038,3,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00026,TC00042,100,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00026,TC00044,2,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Barbara Maynard,27,Male,Finance,4,2.61
+CR00026,TC00045,1,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00026,TC00047,1,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Brad Griffin,27,Male,Design,4,1.79
+CR00026,TC00049,18,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,47.7,4.73,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00027,TC00004,9,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00027,TC00007,9,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00027,TC00017,1,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00027,TC00021,5,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00027,TC00022,1,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00027,TC00023,1,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Robert Mack,32,Male,Finance,4,2.99
+CR00027,TC00025,3,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Justin Pham,29,Male,Web Development,4,2.17
+CR00027,TC00027,4,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00027,TC00028,1,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Timothy Bailey,27,Female,Business,3,1.06
+CR00027,TC00034,2,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00027,TC00036,1,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00027,TC00038,2,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00027,TC00042,90,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00027,TC00043,2,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,John Williams,30,Female,Project Management,1,1.05
+CR00027,TC00047,1,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Brad Griffin,27,Male,Design,4,1.79
+CR00027,TC00049,18,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00027,TC00051,2,Neural Networks,Machine Learning,Free,Advanced,0.0,9.3,1.81,John Obrien,36,Female,Design,2,1.77
+CR00028,TC00003,1,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Amber Torres,32,Male,Design,4,1.56
+CR00028,TC00004,7,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00028,TC00007,5,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00028,TC00009,1,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00028,TC00010,2,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00028,TC00016,1,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,David Carlson,33,Male,Data Science,1,2.92
+CR00028,TC00017,1,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00028,TC00021,13,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00028,TC00022,2,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00028,TC00025,2,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Justin Pham,29,Male,Web Development,4,2.17
+CR00028,TC00026,2,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00028,TC00027,1,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00028,TC00031,3,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00028,TC00034,2,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00028,TC00038,4,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00028,TC00042,99,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00028,TC00043,3,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,John Williams,30,Female,Project Management,1,1.05
+CR00028,TC00044,2,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Barbara Maynard,27,Male,Finance,4,2.61
+CR00028,TC00047,2,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Brad Griffin,27,Male,Design,4,1.79
+CR00028,TC00049,17,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00028,TC00051,1,Deep Learning,Machine Learning,Paid,Advanced,0.78,44.96,3.89,John Obrien,36,Female,Design,2,1.77
+CR00029,TC00004,11,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00029,TC00007,11,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00029,TC00009,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00029,TC00010,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Frances Sanchez,29,Male,Data Science,1,2.18
+CR00029,TC00014,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Susan Randolph,49,Male,Project Management,3,2.45
+CR00029,TC00016,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,David Carlson,33,Male,Data Science,1,2.92
+CR00029,TC00017,2,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00029,TC00021,12,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00029,TC00022,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00029,TC00023,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Robert Mack,32,Male,Finance,4,2.99
+CR00029,TC00026,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00029,TC00027,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00029,TC00028,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Timothy Bailey,27,Female,Business,3,1.06
+CR00029,TC00034,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00029,TC00036,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00029,TC00038,3,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00029,TC00042,92,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00029,TC00043,2,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,John Williams,30,Female,Project Management,1,1.05
+CR00029,TC00045,1,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00029,TC00049,10,Natural Language Processing,Machine Learning,Free,Beginner,0.0,16.33,1.13,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00030,TC00003,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Amber Torres,32,Male,Design,4,1.56
+CR00030,TC00004,5,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Kristi Scott,34,Female,Machine Learning,9,4.39
+CR00030,TC00007,9,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Angela Beard,28,Female,Machine Learning,6,4.36
+CR00030,TC00009,2,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00030,TC00014,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Susan Randolph,49,Male,Project Management,3,2.45
+CR00030,TC00016,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,David Carlson,33,Male,Data Science,1,2.92
+CR00030,TC00017,2,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00030,TC00021,7,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Adam Holmes,34,Female,Machine Learning,2,3.99
+CR00030,TC00022,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00030,TC00023,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Robert Mack,32,Male,Finance,4,2.99
+CR00030,TC00025,3,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Justin Pham,29,Male,Web Development,4,2.17
+CR00030,TC00026,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00030,TC00031,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00030,TC00034,3,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00030,TC00036,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00030,TC00038,2,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00030,TC00042,107,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00030,TC00043,3,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,John Williams,30,Female,Project Management,1,1.05
+CR00030,TC00045,2,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00030,TC00049,15,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00030,TC00051,1,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,38.49,1.73,John Obrien,36,Female,Design,2,1.77
+CR00031,TC00001,5,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00031,TC00006,4,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00031,TC00012,3,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00031,TC00031,33,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00031,TC00032,6,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,James Holder,44,Male,Cybersecurity,1,3.11
+CR00031,TC00040,90,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00031,TC00046,4,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00031,TC00055,8,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00031,TC00059,7,Network Security,Cybersecurity,Free,Intermediate,0.0,26.52,1.91,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00032,TC00001,8,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00032,TC00006,7,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00032,TC00012,4,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00032,TC00031,29,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00032,TC00032,1,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,James Holder,44,Male,Cybersecurity,1,3.11
+CR00032,TC00040,93,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00032,TC00046,8,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00032,TC00055,8,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00032,TC00059,5,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,16.74,2.38,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00033,TC00001,4,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00033,TC00006,8,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00033,TC00012,6,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00033,TC00031,33,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00033,TC00032,4,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,James Holder,44,Male,Cybersecurity,1,3.11
+CR00033,TC00040,97,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00033,TC00046,4,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00033,TC00055,5,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00033,TC00059,6,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,48.25,3.93,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00034,TC00001,4,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00034,TC00006,5,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00034,TC00012,1,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00034,TC00031,21,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00034,TC00032,5,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,James Holder,44,Male,Cybersecurity,1,3.11
+CR00034,TC00040,92,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00034,TC00046,5,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00034,TC00055,8,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00034,TC00059,9,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,47.44,1.35,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00035,TC00001,3,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00035,TC00006,7,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00035,TC00012,7,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Christopher Nelson,48,Female,Cybersecurity,2,3.85
+CR00035,TC00031,30,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Brenda Mercer,47,Female,Cybersecurity,1,1.86
+CR00035,TC00032,7,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,James Holder,44,Male,Cybersecurity,1,3.11
+CR00035,TC00040,103,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00035,TC00046,6,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Brent Walters,33,Male,Cybersecurity,6,3.87
+CR00035,TC00055,4,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Alison Wilson,47,Female,Cybersecurity,12,3.53
+CR00035,TC00059,12,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,42.59,4.94,Noah Stewart,48,Female,Cybersecurity,6,3.82
+CR00036,TC00009,4,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00036,TC00014,11,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Susan Randolph,49,Male,Project Management,3,2.45
+CR00036,TC00018,20,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Kari Pierce,47,Female,Project Management,11,4.28
+CR00036,TC00040,56,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00036,TC00042,57,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00036,TC00043,10,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,John Williams,30,Female,Project Management,1,1.05
+CR00036,TC00060,19,Agile Project Management,Project Management,Free,Beginner,0.0,15.75,4.68,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00037,TC00009,9,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00037,TC00014,7,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Susan Randolph,49,Male,Project Management,3,2.45
+CR00037,TC00018,18,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Kari Pierce,47,Female,Project Management,11,4.28
+CR00037,TC00040,50,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00037,TC00042,41,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00037,TC00043,12,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,John Williams,30,Female,Project Management,1,1.05
+CR00037,TC00060,16,Scrum Essentials,Project Management,Free,Intermediate,0.0,33.93,3.45,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00038,TC00009,12,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00038,TC00014,7,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Susan Randolph,49,Male,Project Management,3,2.45
+CR00038,TC00018,19,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Kari Pierce,47,Female,Project Management,11,4.28
+CR00038,TC00040,54,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00038,TC00042,50,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00038,TC00043,7,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,John Williams,30,Female,Project Management,1,1.05
+CR00038,TC00060,9,Risk Management,Project Management,Paid,Intermediate,342.61,17.14,4.84,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00039,TC00009,10,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00039,TC00014,7,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Susan Randolph,49,Male,Project Management,3,2.45
+CR00039,TC00018,19,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Kari Pierce,47,Female,Project Management,11,4.28
+CR00039,TC00040,42,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00039,TC00042,63,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00039,TC00043,9,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,John Williams,30,Female,Project Management,1,1.05
+CR00039,TC00060,17,Project Planning,Project Management,Paid,Advanced,346.71,3.42,1.23,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00040,TC00009,4,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Alexander Tucker,49,Female,Project Management,2,2.22
+CR00040,TC00014,15,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Susan Randolph,49,Male,Project Management,3,2.45
+CR00040,TC00018,13,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Kari Pierce,47,Female,Project Management,11,4.28
+CR00040,TC00040,57,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00040,TC00042,55,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00040,TC00043,10,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,John Williams,30,Female,Project Management,1,1.05
+CR00040,TC00060,20,Leadership in Projects,Project Management,Paid,Beginner,327.99,12.13,1.51,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00041,TC00005,5,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,David Williams,34,Male,Finance,2,3.11
+CR00041,TC00023,15,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Robert Mack,32,Male,Finance,4,2.99
+CR00041,TC00037,16,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Debra Escobar,47,Male,Finance,8,4.39
+CR00041,TC00039,5,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00041,TC00040,68,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00041,TC00042,48,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00041,TC00044,8,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Barbara Maynard,27,Male,Finance,4,2.61
+CR00041,TC00048,1,Financial Accounting,Finance,Paid,Beginner,53.86,47.08,2.47,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00042,TC00005,5,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,David Williams,34,Male,Finance,2,3.11
+CR00042,TC00023,19,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Robert Mack,32,Male,Finance,4,2.99
+CR00042,TC00037,30,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Debra Escobar,47,Male,Finance,8,4.39
+CR00042,TC00039,9,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00042,TC00040,48,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00042,TC00042,49,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00042,TC00044,19,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Barbara Maynard,27,Male,Finance,4,2.61
+CR00042,TC00048,4,Investment Strategies,Finance,Free,Intermediate,0.0,34.83,4.1,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00043,TC00005,4,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,David Williams,34,Male,Finance,2,3.11
+CR00043,TC00023,18,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Robert Mack,32,Male,Finance,4,2.99
+CR00043,TC00037,18,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Debra Escobar,47,Male,Finance,8,4.39
+CR00043,TC00039,8,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00043,TC00040,65,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00043,TC00042,49,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00043,TC00044,10,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Barbara Maynard,27,Male,Finance,4,2.61
+CR00043,TC00048,10,Corporate Finance,Finance,Free,Beginner,0.0,31.77,4.14,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00044,TC00005,3,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,David Williams,34,Male,Finance,2,3.11
+CR00044,TC00023,13,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Robert Mack,32,Male,Finance,4,2.99
+CR00044,TC00037,26,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Debra Escobar,47,Male,Finance,8,4.39
+CR00044,TC00040,55,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00044,TC00042,52,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00044,TC00044,10,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Barbara Maynard,27,Male,Finance,4,2.61
+CR00044,TC00048,2,Personal Finance,Finance,Paid,Intermediate,119.04,23.41,2.75,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00045,TC00005,13,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,David Williams,34,Male,Finance,2,3.11
+CR00045,TC00023,9,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Robert Mack,32,Male,Finance,4,2.99
+CR00045,TC00037,21,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Debra Escobar,47,Male,Finance,8,4.39
+CR00045,TC00039,3,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00045,TC00040,60,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00045,TC00042,51,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00045,TC00044,14,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Barbara Maynard,27,Male,Finance,4,2.61
+CR00045,TC00048,1,Financial Modeling,Finance,Free,Advanced,0.0,6.36,1.59,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00046,TC00011,6,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00046,TC00027,21,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00046,TC00029,4,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00046,TC00030,5,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00046,TC00040,49,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00046,TC00041,5,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55
+CR00046,TC00042,43,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00046,TC00054,7,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,9.4,1.2,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00047,TC00011,12,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00047,TC00027,23,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00047,TC00029,10,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00047,TC00030,11,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00047,TC00040,47,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00047,TC00041,7,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55
+CR00047,TC00042,51,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00047,TC00054,5,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,1.55,2.68,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00048,TC00011,6,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00048,TC00027,27,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00048,TC00029,11,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00048,TC00030,3,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00048,TC00040,51,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00048,TC00041,11,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55
+CR00048,TC00042,67,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00048,TC00054,10,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,42.7,3.64,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00049,TC00011,8,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00049,TC00027,21,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00049,TC00029,10,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00049,TC00030,8,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00049,TC00040,39,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00049,TC00041,10,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55
+CR00049,TC00042,60,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00049,TC00054,7,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,28.33,3.11,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00050,TC00011,7,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Carol Edwards,37,Female,Artificial Intelligence,8,3.55
+CR00050,TC00027,27,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Laurie Michael,44,Female,Artificial Intelligence,3,1.55
+CR00050,TC00029,10,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00050,TC00030,10,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00050,TC00040,54,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00050,TC00041,7,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55
+CR00050,TC00042,48,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00050,TC00054,11,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,7.55,4.55,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28
+CR00051,TC00001,3,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00051,TC00005,2,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,David Williams,34,Male,Finance,2,3.11
+CR00051,TC00006,2,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00051,TC00013,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00051,TC00015,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,John Armstrong,43,Male,Data Science,7,3.07
+CR00051,TC00025,2,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Justin Pham,29,Male,Web Development,4,2.17
+CR00051,TC00026,3,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00051,TC00029,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00051,TC00030,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00051,TC00032,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,James Holder,44,Male,Cybersecurity,1,3.11
+CR00051,TC00034,8,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00051,TC00035,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00051,TC00040,48,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00051,TC00042,54,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00051,TC00045,10,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00051,TC00048,3,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00051,TC00049,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00051,TC00052,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Susan Johnson,34,Female,Business,12,3.43
+CR00051,TC00057,1,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Brittany Scott,44,Male,Data Science,7,3.44
+CR00051,TC00058,27,HTML & CSS,Web Development,Paid,Advanced,37.89,24.11,1.3,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00052,TC00005,1,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,David Williams,34,Male,Finance,2,3.11
+CR00052,TC00015,1,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,John Armstrong,43,Male,Data Science,7,3.07
+CR00052,TC00019,2,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00052,TC00025,11,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Justin Pham,29,Male,Web Development,4,2.17
+CR00052,TC00026,6,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00052,TC00032,2,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,James Holder,44,Male,Cybersecurity,1,3.11
+CR00052,TC00034,3,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00052,TC00040,40,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00052,TC00042,50,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00052,TC00045,6,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00052,TC00048,1,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00052,TC00049,1,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00052,TC00057,1,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Brittany Scott,44,Male,Data Science,7,3.44
+CR00052,TC00058,28,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00052,TC00060,1,JavaScript Mastery,Web Development,Free,Beginner,0.0,40.76,2.2,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00053,TC00006,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Rebecca Webb,49,Male,Cybersecurity,14,3.36
+CR00053,TC00019,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00053,TC00020,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00053,TC00025,3,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Justin Pham,29,Male,Web Development,4,2.17
+CR00053,TC00026,10,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00053,TC00029,3,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00053,TC00030,2,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,David Aguirre,50,Male,Artificial Intelligence,6,3.01
+CR00053,TC00034,8,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00053,TC00035,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00053,TC00039,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00053,TC00040,52,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00053,TC00042,42,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00053,TC00045,11,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00053,TC00050,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00053,TC00052,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Susan Johnson,34,Female,Business,12,3.43
+CR00053,TC00058,24,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00053,TC00060,1,React for Beginners,Web Development,Free,Advanced,0.0,40.07,2.67,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00054,TC00013,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00054,TC00015,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,John Armstrong,43,Male,Data Science,7,3.07
+CR00054,TC00019,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00054,TC00020,1,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00054,TC00025,6,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Justin Pham,29,Male,Web Development,4,2.17
+CR00054,TC00026,8,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00054,TC00029,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00054,TC00032,1,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,James Holder,44,Male,Cybersecurity,1,3.11
+CR00054,TC00034,8,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00054,TC00035,1,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00054,TC00039,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Elizabeth Bishop,34,Male,Finance,7,3.31
+CR00054,TC00040,48,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00054,TC00042,57,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00054,TC00045,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00054,TC00048,1,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00054,TC00049,3,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00054,TC00050,1,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00054,TC00052,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Susan Johnson,34,Female,Business,12,3.43
+CR00054,TC00057,1,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Brittany Scott,44,Male,Data Science,7,3.44
+CR00054,TC00058,26,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00054,TC00060,2,Backend Development with Node.js,Web Development,Free,Beginner,0.0,48.57,3.32,Benjamin Gray,48,Female,Project Management,14,3.32
+CR00055,TC00001,1,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Leonard Montgomery,44,Female,Cybersecurity,6,3.24
+CR00055,TC00005,1,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,David Williams,34,Male,Finance,2,3.11
+CR00055,TC00015,1,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,John Armstrong,43,Male,Data Science,7,3.07
+CR00055,TC00020,3,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00055,TC00025,5,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Justin Pham,29,Male,Web Development,4,2.17
+CR00055,TC00026,8,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Patrick Wilson,29,Male,Web Development,1,2.83
+CR00055,TC00029,1,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,David Webb,50,Male,Artificial Intelligence,2,3.1
+CR00055,TC00032,2,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,James Holder,44,Male,Cybersecurity,1,3.11
+CR00055,TC00034,6,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Brandon Dawson,38,Male,Web Development,3,2.79
+CR00055,TC00040,61,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00055,TC00042,49,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00055,TC00045,6,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Emily Gutierrez,28,Female,Web Development,5,1.07
+CR00055,TC00048,1,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Theresa Gonzalez,30,Male,Finance,7,3.18
+CR00055,TC00049,4,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Valerie Wiley,46,Female,Machine Learning,6,3.46
+CR00055,TC00050,2,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00055,TC00052,2,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Susan Johnson,34,Female,Business,12,3.43
+CR00055,TC00057,2,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Brittany Scott,44,Male,Data Science,7,3.44
+CR00055,TC00058,23,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,43.95,4.74,Andrew Anderson,49,Male,Web Development,7,3.71
+CR00056,TC00002,15,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00056,TC00013,2,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00056,TC00017,4,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00056,TC00019,3,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00056,TC00020,2,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00056,TC00022,2,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00056,TC00024,13,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00056,TC00035,3,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00056,TC00036,5,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00056,TC00038,9,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00056,TC00040,43,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00056,TC00042,46,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00056,TC00050,1,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,22.89,3.15,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00057,TC00002,9,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00057,TC00013,2,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00057,TC00017,2,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00057,TC00019,1,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00057,TC00020,1,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00057,TC00022,6,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00057,TC00024,12,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00057,TC00035,7,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00057,TC00036,6,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00057,TC00038,8,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00057,TC00040,45,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00057,TC00042,37,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00057,TC00050,4,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,49.73,3.89,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00058,TC00002,15,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00058,TC00013,3,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00058,TC00017,11,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00058,TC00019,5,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00058,TC00020,4,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00058,TC00022,6,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00058,TC00024,10,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00058,TC00035,5,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00058,TC00036,3,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00058,TC00038,8,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00058,TC00040,61,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00058,TC00042,61,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00058,TC00050,2,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,1.46,4.44,Alexander Williams,32,Female,Digital Marketing,3,3.41
+CR00059,TC00002,16,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00059,TC00013,3,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00059,TC00017,5,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00059,TC00019,3,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00059,TC00020,3,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00059,TC00022,9,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00059,TC00024,9,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00059,TC00035,6,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00059,TC00036,9,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00059,TC00038,10,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00059,TC00040,44,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00059,TC00042,44,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,5.95,4.66,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00060,TC00002,7,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Jill Day,32,Female,Digital Marketing,9,4.14
+CR00060,TC00013,1,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Brian Carrillo,35,Female,Digital Marketing,6,3.42
+CR00060,TC00017,7,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Brian Perez,36,Male,Digital Marketing,4,2.33
+CR00060,TC00019,7,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Tommy Haynes,35,Male,Digital Marketing,8,3.4
+CR00060,TC00020,2,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Tara Reynolds,44,Female,Digital Marketing,10,3.23
+CR00060,TC00022,5,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,John Holmes,33,Male,Digital Marketing,3,2.5
+CR00060,TC00024,9,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Michael Kim,40,Male,Digital Marketing,6,4.22
+CR00060,TC00035,3,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Sharon Jackson,27,Male,Digital Marketing,5,3.13
+CR00060,TC00036,10,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Brenda Mclean,28,Male,Digital Marketing,4,1.39
+CR00060,TC00038,7,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Jeffrey Clark,43,Male,Digital Marketing,1,2.38
+CR00060,TC00040,49,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Kimberly Miller,49,Male,Cybersecurity,24,4.58
+CR00060,TC00042,54,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Yolanda Levine,49,Female,Machine Learning,21,4.97
+CR00060,TC00050,4,Content Creation,Digital Marketing,Free,Beginner,0.0,8.95,2.14,Alexander Williams,32,Female,Digital Marketing,3,3.41

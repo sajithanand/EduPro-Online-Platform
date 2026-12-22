@@ -78,8 +78,12 @@ def main() -> None:
 
     tx_path = OUT_DIR / "transactions_enriched.parquet"
     ci_path = OUT_DIR / "course_instructor_grain.parquet"
+    tx_csv_path = OUT_DIR / "transactions_enriched.csv"
+    ci_csv_path = OUT_DIR / "course_instructor_grain.csv"
     tx_enriched.to_parquet(tx_path, index=False)
     ci_grain.to_parquet(ci_path, index=False)
+    tx_enriched.to_csv(tx_csv_path, index=False)
+    ci_grain.to_csv(ci_csv_path, index=False)
 
     # Save a compact JSON/text audit summary for your paper's data-quality section
     audit_summary = [
@@ -92,7 +96,9 @@ def main() -> None:
         f"course_instructor_pairs={len(ci_grain)}",
     ]
     (OUT_DIR / "audit_summary.txt").write_text("\n".join(audit_summary) + "\n", encoding="utf-8")
-    print(f"\nWrote:\n- {tx_path}\n- {ci_path}\n- {OUT_DIR / 'audit_summary.txt'}")
+    print(
+        f"\nWrote:\n- {tx_path}\n- {ci_path}\n- {tx_csv_path}\n- {ci_csv_path}\n- {OUT_DIR / 'audit_summary.txt'}"
+    )
 
 
 if __name__ == "__main__":

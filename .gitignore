@@ -3,6 +3,8 @@ __pycache__/
 *.pyc
 .pytest_cache/
 data/processed/*
+!data/processed/transactions_enriched.csv
+!data/processed/course_instructor_grain.csv
 !data/processed/transactions_enriched.parquet
 !data/processed/course_instructor_grain.parquet
 !data/processed/kpis/
